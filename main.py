@@ -1,3 +1,3 @@
-name = input("Привет, Как тебя зовут?")
+number = int(input("Введи число: "))
 
-print(f"Привет, {name}")
+print(f"Квадрат числа равен:{number ** 2} ")
