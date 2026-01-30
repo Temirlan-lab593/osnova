@@ -1,11 +1,3 @@
-number = int(input("Введите число: "))
+name = input("Привет, Как тебя зовут?")
 
-if number % 2 == 1:
-    print("Не четное")
-
-elif number % 1 == 0:
-    print("Четное")
-
-
-    
-    
+print(f"Привет, {name}")
