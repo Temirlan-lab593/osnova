@@ -1,6 +1,6 @@
-number = int(input("Ввод: "))
+word = input("Ввод: ")
 
-if number >= 10 and number <= 20:
-    print("В диапазоне")
+if len(word) > 5:
+    print("Длинное")
 else:
-    print("Вне диапазона")
+    print("Короткое")
