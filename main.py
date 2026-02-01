@@ -1,8 +1,8 @@
-price = float(input("Ввод: "))
+grade = int(input("Ввод: "))
 
-if price > 1000:
-    res = price * 0.9
+if grade == 5:
+    print("Отлично")
+elif grade == 4:
+    print("Хорошо")
 else:
-    res = price
-
-print(res)
+    print("Старайся")
