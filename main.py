@@ -1,5 +1,6 @@
-a = int(input("Введите первое число: "))
-b = int(input("Введите второе число: "))
-res = a + b
+number = int(input("Ввод: "))
 
-print(f"Сумма {a} и {b} равна {res}")
+if number >= 10 and number <= 20:
+    print("В диапазоне")
+else:
+    print("Вне диапазона")
