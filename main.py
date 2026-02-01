@@ -1,5 +1,7 @@
-word = input()
-n = int(input())
+a = int(input())
+b = int(input())
 
-for _ in range(n):
-    print(word, end=" ")
+if a > b:
+    print(a)
+else:
+    print(b)
