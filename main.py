@@ -1,6 +1,6 @@
-word = input("Ввод: ")
+number = int(input("Ввод: "))
 
-if len(word) > 5:
-    print("Длинное")
-else:
-    print("Короткое")
+while number < 100:
+    number = number * 2  # или короче: number *= 2
+
+print(number)
