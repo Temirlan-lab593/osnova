@@ -1,6 +1,5 @@
-age = int(input())
+word = input()
+n = int(input())
 
-if age >= 18:
-    print("Доступ разрешен")
-else:
-    print("Маловат еще")
+for _ in range(n):
+    print(word, end=" ")
