@@ -1,5 +1,6 @@
-n = int(input("Введите число N: "))
+a = float(input("Введите первое число: "))
+b = float(input("Введите второе число: "))
 
-while n >= 0:
-    print(n, end=" ")
-    n -= 1  
+result = (a + b) / 2
+
+print(result)
