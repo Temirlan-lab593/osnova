@@ -1,4 +1,5 @@
-word = input("Введите слово: ")
-
-if "а" in word:
-    print("Найдена")
+while True:
+    text = input("Введите что-нибудь: ")
+    
+    if text.lower() == "стоп":
+        break
