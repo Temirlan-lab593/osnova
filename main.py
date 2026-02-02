@@ -1,3 +1,6 @@
-n = int(input("Введите число: "))
+text = input("Введите строку: ")
 
-print(f"Результат: {n * 10}")
+if not text:
+    print("Пусто")
+else:
+    print("Текст есть")
