@@ -1,4 +1,8 @@
-number = int(input("Ввод: "))
+n = int(input("Введите число N: "))
 
-if number % 3 == 0:
-    print("Да")
+summa = 0
+
+for i in range(1, n + 1):
+    summa += i
+
+print(summa)
