@@ -1,2 +1,4 @@
-for i in range(2, 11, 2):
-    print(i, end=" ")
+word = input("Введите слово: ")
+
+if "а" in word:
+    print("Найдена")
